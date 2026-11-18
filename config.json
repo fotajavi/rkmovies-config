@@ -1,40 +1,40 @@
 {
   "version": {
-    "latest_version": "1.4.0",
+    "latest_version": "1.4.2",
     "force_update": false,
     "website_url": "https://rkmovies.dpdns.org/",
-    "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.0",
+    "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.2",
     "changelog": [
-      "Added multi-language audio & subtitle support with instant track switching",
-      "Integrated fast video download feature for offline viewing",
-      "Redesigned modern video player with centered progress dot and flawless touch responsiveness",
-      "Fixed instant control hiding and touch pause on mobile & PC",
-      "Mobile audio/subtitle bottom sheet; wider AV panel with custom scrollbars on PC"
+      "Fixed ad-gate stabilization with strict 2x daily schedule (6:00 AM & 6:00 PM)",
+      "Resolved background stream authorization desync on app update",
+      "Added desktop top navigation back button and smooth catalog navigation",
+      "Retained downloaded movies across app updates and reinstalls",
+      "Enhanced audio and subtitle track synchronization and high-speed streaming"
     ]
   },
   "platforms": {
     "android": {
-      "latest_version": "1.4.0",
+      "latest_version": "1.4.2",
       "force_update": false,
       "website_url": "https://rkmovies.dpdns.org/android",
-      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.0",
+      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.2",
       "changelog": [
-        "Multi-language audio and subtitle selector in mobile bottom sheet",
-        "Direct video download feature with native storage management",
-        "Redesigned player controls: centered progress bar dot & persistent control visibility",
-        "Fixed mobile pause/play center tap and double tap seek responsiveness"
+        "Fixed ad-gate timing: strictly appears only at 6:00 AM and 6:00 PM on cold start",
+        "Stream playback self-healing: eliminated desync when updating app version",
+        "Preserved downloaded video files in external app storage across reinstalls",
+        "Optimized notification permissions and background playback stability"
       ]
     },
     "desktop": {
-      "latest_version": "1.4.0",
+      "latest_version": "1.4.2",
       "force_update": false,
       "website_url": "https://rkmovies.dpdns.org/pc",
-      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.0",
+      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.2",
       "changelog": [
-        "Multi-language audio track selection and synchronized subtitle rendering",
-        "One-click high-speed video download support",
-        "Fixed desktop video click-to-pause and control hover behavior",
-        "Wider audio/subtitle panel on PC with custom scrollbars, hides with player controls"
+        "Added top-left PC navigation back button for seamless browsing",
+        "Ad-gate 12-hour session unlock persisted safely across PC restarts",
+        "Fixed stream retry and multi-use token caching on Windows",
+        "Optimized 60fps hardware acceleration and audio/subtitle selectors"
       ]
     }
   },
