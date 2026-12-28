@@ -1,40 +1,67 @@
 {
   "version": {
-    "latest_version": "1.4.2",
+    "latest_version": "4.8",
     "force_update": false,
+    "published_at": "2026-12-30",
+    "shutdown_date": "2027-01-06",
     "website_url": "https://rkmovies.dpdns.org/",
-    "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.2",
+    "telegram_url": "https://t.me/+lL4FRP5vGZY2NGVl",
+    "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v4.8",
     "changelog": [
-      "Fixed ad-gate stabilization with strict 2x daily schedule (6:00 AM & 6:00 PM)",
-      "Resolved background stream authorization desync on app update",
-      "Added desktop top navigation back button and smooth catalog navigation",
-      "Retained downloaded movies across app updates and reinstalls",
-      "Enhanced audio and subtitle track synchronization and high-speed streaming"
+      "Fixed stream playback errors across Movies, TV Series, Anime, and search",
+      "Added Live TV with All Country Channels (India, Pakistan, International)",
+      "Added Live Events, Live Matches, Live Cricket Matches, and Sports Channels",
+      "Added 18+ Live TV and 18+ Midnight section with 18+ videos and Hentai",
+      "Brand-new Player & revamped responsive UI with fullscreen episode panel",
+      "New Episode UI with richer cards, descriptions, range tabs, and offline episode controls",
+      "Fixed player playback, fullscreen notch layout, and buffering indicator issues",
+      "Added 4K Ultra HD quality badges and playback in available titles",
+      "Added HEVC (H.265) high-efficiency stream and download support"
     ]
+  },
+  "lifecycle": {
+    "kill_switch": true,
+    "min_supported_version": "4.8",
+    "published_at": "2026-12-30",
+    "shutdown_date": "2027-01-06",
+    "discontinued_title": "This App Version is Discontinued",
+    "discontinued_message": "This version of RKMovies is discontinued. Please download the latest version from our Website or Telegram channel to continue watching.",
+    "website_url": "https://rkmovies.dpdns.org/",
+    "telegram_url": "https://t.me/+lL4FRP5vGZY2NGVl"
   },
   "platforms": {
     "android": {
-      "latest_version": "1.4.2",
+      "latest_version": "4.8",
       "force_update": false,
+      "published_at": "2026-12-30",
+      "shutdown_date": "2027-01-06",
+      "min_supported_version": "4.8",
       "website_url": "https://rkmovies.dpdns.org/android",
-      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.2",
+      "telegram_url": "https://t.me/+lL4FRP5vGZY2NGVl",
+      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v4.8",
       "changelog": [
-        "Fixed ad-gate timing: strictly appears only at 6:00 AM and 6:00 PM on cold start",
-        "Stream playback self-healing: eliminated desync when updating app version",
-        "Preserved downloaded video files in external app storage across reinstalls",
-        "Optimized notification permissions and background playback stability"
+        "Fixed stream and player errors on Android WebView across all providers",
+        "Added Live TV (India, Pakistan, International), Live Events, Live Cricket & Sports Channels",
+        "Added 18+ Live TV and 18+ Midnight section with 18+ videos & Hentai",
+        "New Player, new Mobile UI with punch-hole/notch support, and new Episode UI",
+        "Added 4K quality support on available titles and HEVC (x265) playback & downloads"
       ]
     },
     "desktop": {
-      "latest_version": "1.4.2",
+      "latest_version": "4.8",
       "force_update": false,
+      "published_at": "2026-12-30",
+      "shutdown_date": "2027-01-06",
+      "min_supported_version": "4.8",
       "website_url": "https://rkmovies.dpdns.org/pc",
-      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v1.4.2",
+      "telegram_url": "https://t.me/+lL4FRP5vGZY2NGVl",
+      "github_releases_url": "https://github.com/fotajavi/rkmovies-config/releases/tag/v4.8",
       "changelog": [
-        "Added top-left PC navigation back button for seamless browsing",
-        "Ad-gate 12-hour session unlock persisted safely across PC restarts",
-        "Fixed stream retry and multi-use token caching on Windows",
-        "Optimized 60fps hardware acceleration and audio/subtitle selectors"
+        "Fixed stream playback & player errors across all catalogs",
+        "Added Live TV (India, Pakistan, International), Live Events, Live Cricket & Sports Channels",
+        "Added 18+ Live TV and 18+ Midnight section with 18+ videos & Hentai",
+        "New Player, new UI, new Episode UI with fullscreen episode panel",
+        "Added 4K quality support on available titles and HEVC (H.265) stream & download support"
       ]
     }
   },
@@ -47,5 +74,35 @@
     "message": "Join our official Telegram channel for instant release alerts, movie requests, and future app announcements.",
     "action_text": "Join Telegram",
     "action_url": "https://t.me/+lL4FRP5vGZY2NGVl"
+  },
+  "adgate": {
+    "direct_link_url": "https://gullible-thanks.com/S4Ca3c"
+  },
+  "preroll_ads": {
+    "version": 1,
+    "enabled": true,
+    "refreshMinutes": 30,
+    "placements": {
+      "midnight_video": true,
+      "live18": true
+    },
+    "tags": [
+      {
+        "url": "https://pleasing-sink.com/d.mkFIzYdjGkN-vmZMGyUz/Bemm/9tugZdUnl/kePjT-cc3iNKjKg/3HM/zscStdNZzUcz2QOADDcB0/MlQa",
+        "note": "Primary Hilltop VAST"
+      },
+      {
+        "url": "https://enchantingboss.com/drm_F-znd.GvNQvgZYGyUr/be/mR9zuoZ/UElWkRPfTkcU0/NgzkkS4BNwz/cjt/NQz/QN3oOlT/g/4pMPQl",
+        "note": "Backup Hilltop VAST"
+      }
+    ],
+    "maxWaitSec": 4.2,
+    "cooldownSec": 0,
+    "emptyRotateAfter": 2,
+    "probeMinutes": 12,
+    "restoreMinutes": 30,
+    "maxAdSec": 90,
+    "minSkipSec": 5,
+    "defaultSkipSec": 15
   }
 }
